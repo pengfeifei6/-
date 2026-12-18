@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "求职信息助手",
+  "version": "1.0.0",
+  "description": "保存求职资料，并在申请表单中快速填写。",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "求职信息助手"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
